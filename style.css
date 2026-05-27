@@ -1,6 +1,4 @@
-/* ============================================
-        Genaral Css and Variables 
-============================================*/
+/* Genaral Css and Variables  */
 
 :root {
     --primary-color: #3498db;
@@ -69,6 +67,7 @@ h6 {
 a {
     text-decoration: none;
 }
+
 
 /* navbar */
 .navbar {
@@ -172,6 +171,7 @@ a {
     left: 0;
     bottom: 0;
 }
+
 
 /* About */
 
