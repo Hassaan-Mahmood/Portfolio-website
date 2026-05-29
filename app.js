@@ -62,3 +62,36 @@ document.querySelectorAll('a.nav-link, .back-to-top').forEach(anchor => {
         }
     });
 });
+
+
+
+// Form 
+const form = document.getElementById("form");
+
+form.addEventListener("submit", async function(e) {
+
+    e.preventDefault();
+
+    const formData = new FormData(form);
+
+    const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+    });
+
+    const data = await response.json();
+
+    if(data.success) {
+
+        alert("Message Sent Successfully ✅");
+
+        form.reset();
+
+    } 
+    else {
+
+        alert("Something went wrong ❌");
+
+    }
+
+});

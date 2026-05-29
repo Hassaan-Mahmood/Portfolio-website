@@ -24,9 +24,8 @@
     <nav class="navbar navbar-expand-lg bg-body-tertiary">
         <div class="container">
             <a class="navbar-brand" href="#">HM.Dev</a>
-            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
-                aria-label="Toggle navigation">
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
@@ -66,7 +65,7 @@
                     <h3>Wed Developer & UI/UX Designer</h3>
                     <p>I create beautiful websites and applications that help business grow and stand out in digital
                         world.</p>
-                    <button class="btn-primary" href="#portfolio">View My Work</button>
+                    <a class="btn-primary" href="#portfolio">View My Work</a>
                 </div>
                 <div class="col-lg-5 text-center mt-5 mt-lg-0">
                     <img src="images/hero.png" class="img-fluid profile-picture" alt="Profile Picture">
@@ -120,7 +119,7 @@
                             <div class="col-md-6">
                                 <div class="about-content">
                                     <i class="fas fa-code"></i>
-                                    <h4>We development</h4>
+                                    <h4>Web development</h4>
                                     <p>Building Responsive Interfaces</p>
                                 </div>
                             </div>
@@ -349,7 +348,7 @@
     </section>
 
 
-    <!-- feedback -->
+    <!-- Feedback -->
     <section id="feedback" class="section-padding testimonails">
         <div class="container">
             <div class="row">
@@ -425,19 +424,22 @@
             </div>
             <div class="row">
                 <div class="col-lg-6">
-                    <form>
+                    <!-- <form action="https://api.web3forms.com/submit" method="POST"> -->
+                    <form id="form">
+                        <input type="hidden" name="access_key" value="45e1fcaf-d93e-4304-be18-42be07d9d4e7">
                         <div class="contact-form">
                             <div class="mb-4">
-                                <input type="text" class="form-control" placeholder="Your Name" required>
+                                <input type="text" name="name" class="form-control" placeholder="Your Name" required>
                             </div>
                             <div class="mb-4">
-                                <input type="email" class="form-control" placeholder="Your Email" required>
+                                <input type="email" name="email" class="form-control" placeholder="Your Email" required>
                             </div>
                             <div class="mb-4">
-                                <input type="text" class="form-control" placeholder="Your Subject" required>
+                                <input type="text" name="subject" class="form-control" placeholder="Your Subject"
+                                    required>
                             </div>
                             <div class="mb-4">
-                                <textarea rows="5" class="form-control" placeholder="Enter Your Message"
+                                <textarea rows="5" name="message" class="form-control" placeholder="Enter Your Message"
                                     required></textarea>
                             </div>
                             <button type="submit" class="btn btn-primary w-100">Send Message</button>
@@ -451,7 +453,7 @@
                             <i class="fas fa-map-marker-alt"></i>
                             <div>
                                 <h5>Location</h5>
-                                <p>House 511/8, Gold Street, Patel Para, Karachi</p>
+                                <p>Karachi, Pakistan</p>
                             </div>
                         </div>
                         <div class="contact-detail">
@@ -468,12 +470,21 @@
                                 <p>+92 319 0459182</p>
                             </div>
                         </div>
+                        <div class="cv-box">
+                            <a href="images/My-CV.pdf" class="btn btn-primary cv-btn w-40 mx-sm-auto" target="_blank"
+                                download="">Download CV</a>
+                        </div>
                         <div class="social-icons gap-md-4">
-                            <a href="https://www.facebook.com/hassaan2980" class="social-icon" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                            <a href="https://www.instagram.com/hassaan_2980" class="social-icon" target="_blank"><i class="fab fa-instagram"></i></a>
-                            <a href="https://x.com/hassaan2980" class="social-icon" target="_blank"><i class="fab fa-twitter"></i></a>
-                            <a href="https://www.linkedin.com/in/hassaan-mahmood007" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
-                            <a href="https://github.com/Hassaan-Mahmood" class="social-icon" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="https://www.facebook.com/hassaan2980" class="social-icon" target="_blank"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/hassaan_2980" class="social-icon" target="_blank"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://x.com/hassaan2980" class="social-icon" target="_blank"><i
+                                    class="fab fa-twitter"></i></a>
+                            <a href="https://www.linkedin.com/in/hassaan-mahmood007" target="_blank"
+                                class="social-icon"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://github.com/Hassaan-Mahmood" class="social-icon" target="_blank"><i
+                                    class="fab fa-github"></i></a>
                         </div>
                     </div>
                 </div>

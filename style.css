@@ -334,7 +334,8 @@ a {
 .filter-btn:hover {
     background: var(--gradient);
     color: var(--light-color);
-    border-color: transparent;
+    border-color: var(--gradient);
+    /* border-color: transparent; */
 }
 
 .portfolio-item {
@@ -358,8 +359,7 @@ a {
     position: absolute;
     top: 0;
     left: 0;
-    background-color: rgb(253, 112, 93, 0.9);
-    /* background-color: var(--primary-color);  */
+    background-color: rgba(52, 152, 219, 0.9);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -521,6 +521,19 @@ a {
     color: var(--text-color);
 }
 
+.cv-btn {
+    background: var(--light-color);
+    color: var(--primary-color);
+    border: none;
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+}
+
+.cv-btn:hover {
+    background: var(--gradient);
+
+}
+
 .social-icons {
     margin: 30px auto 0;
     display: flex;
@@ -597,10 +610,18 @@ footer {
 }
 
 
+
+
+
 @media screen and (max-width: 576px) {
     .navbar-brand {
         font-size: 2rem;
         margin-right: 0;
+    }
+
+    /* hero  */
+    .hero {
+        padding: 100px 0 250px;
     }
 
     .about-image::after {
@@ -609,5 +630,15 @@ footer {
         left: -10px;
         right: -10px;
         bottom: -10px;
+    }
+
+    .cv-box {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .cv-btn {
+        margin-bottom: 10px;
     }
 }
